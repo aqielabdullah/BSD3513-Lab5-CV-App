@@ -1,4 +1,6 @@
 # BSD3513 Lab Report 5: CPU Image Classification Web App
+## LIVE DEMO
+https://sd24014-bsd3513-lab5-app.streamlit.app
 
 A CPU-based computer vision web application built with **PyTorch (ResNet-18)** and **Streamlit** to classify uploaded images into ImageNet's 1,000 categories.
 
